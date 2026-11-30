@@ -17,3 +17,5 @@ Kaizen is the Most Powerful Concept of Japanese to improve with serious small st
 Consistency is the key to success
 
 Build Discipline, Motivation comes running 
+
+Good Communication skills always win, when there is a competition between technical skills and communication skills
