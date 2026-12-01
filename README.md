@@ -16,6 +16,7 @@ Kaizen is the Most Powerful Concept of Japanese to improve with serious small st
 
 Consistency is the key to success
 
-Build Discipline, Motivation comes running 
+Build Discipline, Motivation follows you.
+in other words follow discipline motivation follow backs you even if you don't follow motivation 
 
 Good Communication skills always win, when there is a competition between technical skills and communication skills
