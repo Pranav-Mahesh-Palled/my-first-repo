@@ -20,3 +20,5 @@ Build Discipline, Motivation follows you.
 in other words follow discipline motivation follow backs you even if you don't follow motivation 
 
 Good Communication skills always win, when there is a competition between technical skills and communication skills
+
+Practice Problem-Solving daily to improve your problem-solving ability as well as your critical thinking.
