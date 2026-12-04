@@ -22,3 +22,5 @@ in other words follow discipline motivation follow backs you even if you don't f
 Good Communication skills always win, when there is a competition between technical skills and communication skills
 
 Practice Problem-Solving daily to improve your problem-solving ability as well as your critical thinking.
+
+To have a good command on any language you need to enhace your vocabulary. Just by reading one word meaning per day creates a lot of difference. Just Think!
