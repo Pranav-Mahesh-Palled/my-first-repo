@@ -23,3 +23,5 @@ When technical skills and communication skills go head-to-head, strong communica
 Practice problem-solving daily to sharpen both your analytical abilities and critical thinking.
 
 To master any language, expand your vocabulary. Learning just one new word a day makes a massive difference over time. Just think about that!
+
+Keep Learning
