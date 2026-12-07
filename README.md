@@ -24,4 +24,4 @@ Practice problem-solving daily to sharpen both your analytical abilities and cri
 
 To master any language, expand your vocabulary. Learning just one new word a day makes a massive difference over time. Just think about that!
 
-Keep Learning
+Keep Learning Don't lose your creativity.
