@@ -27,3 +27,5 @@ To master any language, expand your vocabulary. Learning just one new word a day
 Keep Learning Don't lose your creativity.
 
 Being Consistent daily is not easy either it's not impossible.
+
+Try to make small changes every day.
