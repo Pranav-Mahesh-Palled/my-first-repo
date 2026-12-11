@@ -22,10 +22,8 @@ When technical skills and communication skills go head-to-head, strong communica
 
 Practice problem-solving daily to sharpen both your analytical abilities and critical thinking.
 
-To master any language, expand your vocabulary. Learning just one new word a day makes a massive difference over time. Just think about that!
+To master any language, start by expanding your vocabulary. Learning just one new word a day can make a massive difference over time—imagine where you’ll be a year from now! 
 
-Keep Learning Don't lose your creativity.
+Keep learning, and never lose your creativity. Staying consistent every single day isn't easy, **but it is entirely possible.** 
 
-Being Consistent daily is not easy either it's not impossible.
-
-Try to make small changes every day, Consistency Matters.
+Focus on making small changes daily. Remember: **consistency matters.**
