@@ -27,3 +27,5 @@ To master any language, start by expanding your vocabulary. Learning just one ne
 Keep learning, and never lose your creativity. Staying consistent every single day isn't easy, **but it is entirely possible.** 
 
 Focus on making small changes daily. Remember: **consistency matters.**
+
+Start Building your discipline.
