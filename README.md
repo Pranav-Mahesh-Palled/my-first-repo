@@ -29,3 +29,5 @@ Keep learning, and never lose your creativity. Staying consistent every single d
 Focus on making small changes daily. Remember: **consistency matters.**
 
 Start Building your discipline, Consistency Builds Automatically!!
+
+Make sure that each and every step of your journey is noted because not only building progress but to note it
