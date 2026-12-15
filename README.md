@@ -30,4 +30,4 @@ Focus on making small changes daily. Remember: **consistency matters.**
 
 Start Building your discipline, Consistency Builds Automatically!!
 
-Make sure that each and every step of your journey is noted because not only building progress but to note it
+Make sure that each and every step of your journey is noted because not only building progress but to note it. How much you give that much you earn be it anything, so try to share and learn to donate knowledge.
